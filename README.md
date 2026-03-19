@@ -67,7 +67,9 @@ User → AWS LoadBalancer → Kubernetes (EKS Cluster) → Flask Application →
 - Integrate monitoring tools like Prometheus and Grafana.
 - Deploy infrastructure using Terraform (Infrastructure as Code).
 
-* Note : Application source code is open source. All infrastructure, containerization, and deployment work is done by me.
+
+
+### Note : Application source code is open source. All infrastructure, containerization, and deployment work is done by me.
 
 ## Screenshots :
 
